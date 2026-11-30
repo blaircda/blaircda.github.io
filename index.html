@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Poppins">
+<style>
+  :root {
+--bg: #f8f9fb;
+--ink:#000c00;
+--surface:#ffffff;
+--surface-alt: #ffffff;
+--accent: #1d4ed8;
+--accent-soft: #eff4ff;
+--physics: #641E16;
+--physics-soft:#F2D7D5;
+--ai: #512E5F;
+--ai-soft:#EBDEF0;
+--data:#154360;
+--data-soft:#D6EAF8;
+--modelling:#0B5345;
+--modelling-soft:#D0ECE7;
+--comm:#7D6608;
+--comm-soft:#FCF3CF;
+--lead:#6E2C00;
+--lead-soft:#F6DDCC;
+--python:#186A3B;
+--python-soft:#D5F5E3;
+--shadow: 0 5px 3px rgba(15, 23, 42, 0.06), 0 6px 18px rgba(15, 23, 42, 0.04);
+}
+
+a {
+color:blue
+}
+body {
+margin: 0;
+font-family: 'Poppins', sans-serif;
+background: var(--bg);
+color: var(--ink);
+line-height: 1.65;
+font-size: 16.5px;
+-webkit-font-smoothing: antialiased;
+}
+
+.container {
+max-width: 980px;
+margin: 0 auto;
+padding: 2.5rem 1.5rem 4.5rem;
+}
+
+header.header h1 {
+margin: 0 0 0.75rem;
+font-size: clamp(1.6rem, 3vw, 2.2rem);
+line-height: 1.22;
+letter-spacing: -0.02em;
+}
+
+header.header p.blurb {
+margin: 0 0 1.25rem;
+color: ##180501;
+font-size: 1rem;
+max-width: 70%;
+}
+
+h2 {
+font-size: 1.38rem;
+letter-spacing: -0.015em;
+margin: 1rem 0 0 0rem;
+padding-top:0.45rem;
+padding-bottom: 0.45rem;
+border-bottom: 2px solid var(--border);
+color: #0f172a;
+}
+
+.standout {
+#background: linear-gradient(180deg, #ffffff 0%, #bcbcbf 100%);
+background:#ffffff;
+border: 1px solid #bfdbfe;
+border-top: 5px solid #bfdbfe;
+border-radius: 12px;
+padding: 1.1rem  2rem 1.75rem 2rem;
+box-shadow: var(--shadow);
+}
+  
+.controls {
+display: flex;
+flex-wrap: wrap;
+gap: 0.5rem;
+margin-bottom: 1rem;
+}
+  
+.badge {
+display: inline-block;
+float:right;
+padding: 0.2rem 0.55rem;
+border-radius: 10px;
+font-size: .85rem;
+font-weight: 700;
+letter-spacing: 0.01em;
+white-space: nowrap;
+border: 1px solid transparent;
+}
+
+.info-card {
+background: var(--surface);
+#border: 1px solid var(--border);
+border-radius: 20px;
+border: 0px solid #bfdbfe;
+border-left: 2px solid #bfdbfe;
+border-right: 2px solid #bfdbfe;
+border-top: 1px solid #bfdbfe;
+border-bottom: 1px solid #bfdbfe;
+
+padding: 0.5rem 1.25rem 0.5rem 1.5rem;
+box-shadow: var(--shadow);
+}
+
+.info-card-head {
+display: flex;
+flex-wrap: wrap;
+align-items: center;
+justify-content: left;
+gap: 0.6rem;
+margin-bottom: 0.2rem;
+padding:0.75rem 0rem 0rem 0rem;
+border-bottom: 1px solid var(--surface-alt);
+}
+
+.bg-card .info-card-title {
+font-weight:700;
+font-size:110%;
+}
+
+.info-card .info-card-title {
+font-weight:700;
+font-size:120%;
+}
+
+.filter-btn {
+border: 1px solid var(--border);
+background: var(--surface);
+color: var(--ink);
+padding: 0.38rem 0.8rem;
+border-radius: 999px;
+font-size: 0.84rem;
+font-weight: 600;
+cursor: pointer;
+transition: all 0.15s ease;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+}
+  
+.filter-btn:hover { background: var(--surface-alt); }
+.filter-btn.active {
+background: #0f172a;
+color: #ffffff;
+border-color: #0f172a;
+}
+  
+.badge-physics { background: var(--physics-soft); color: var(--physics)}
+.badge-ai { background: var(--ai-soft); color: var(--ai)}
+.badge-data { background: var(--data-soft); color: var(--data)}
+.badge-modelling { background: var(--modelling-soft); color: var(--modelling)}
+.badge-comm { background: var(--comm-soft); color: var(--comm)}
+.badge-lead { background: var(--lead-soft); color: var(--lead)}
+.badge-python { background: var(--python-soft); color: var(--python)}
+
+summary { cursor: pointer; }
+
+</style>
+</head>
+<body>
+<div class="container">
+  <header class="header">
+    <div class="above"><a href="https://www.linkedin.com/in/chris-blair-057398392">LinkedIn</a> <a href="https://www.github.com/blaircda">GitHub</a></div>
+    <h1>Chris Blair</h1>
+    <p class="blurb">
+      I am a former theoretical physicist, specialising in developing creative analytical and computational approaches to complex or open-ended problems.
+    </p>
+  </header>
+
+  <h2>Background</h2>
+  <div class="standout">
+  <div class="cards-grid">
+    <article class="bg-card">
+      <div class="info-card-head">
+      <span class="info-card-title">Postdoctoral researcher, Institute of Theoretical Physics, Universidad Autónoma de Madrid</span>      <span class="">2022-2025</span>
+      </div>
+      <details><summary>8 research publications, 10+ invited presentations</summary>
+      <ul>
+        <li>Led independent and collaborative research projects on string theory.</li>
+        <li>Developed new analytical frameworks to address and solve open probems, building on novel connections between previous distinct research topics.</li>
+        <li>Supervised and mentored junior scientists</li>
+      </ul>
+    </details>
+    </article>
+
+      <article class="bg-card">
+      <div class="info-card-head">
+      <span class="info-card-title">Postdoctoral researcher, Vrije Universtiteit Brussel</span>      <span class="">2015-2022</span>
+      </div>
+      <details><summary>20 research publications, 25+ invited presentations, awarded 2 postdoctoral fellowships cumulative value €400k</summary>
+      <ul>
+        <li>Led independent and collaborative research projects. Made major contributions to development and application of a comprehensive new approach to longstanding problems in string theory.</li>
+        <li>Co-authored an invited review article on these developments</li>
+        <li>Taught at Masters and undergraduate level</li>
+        <li>Organised research seminars attended by 50+ weekly participants</li>
+      </ul>
+    </article>
+
+    <article class="bg-card">
+      <div class="info-card-head">
+      <span class="info-card-title">Research professor part-time, Vrije Universiteit Brussel</span>      <span class="">2017-2023</span>
+      </div>
+      <details><summary>Co-led research project grant, value €393k over 4 year, generating 40 research publications</summary>
+      <ul>
+        <li>Established and led individual research objectives</li>
+        <li>Recruited, supervised and mentored a team of postdoctoral and PhD researchers</li>
+        <li>Supervised thesis projects at PhD, Masters and Bachelor levels</li>
+      </details>
+    </article>
+
+    <article class="bg-card">
+      <div class="info-card-head">
+      <span class="info-card-title">PhD, University of Cambridge</span>      <span class="">2011-2015</span>
+      </div>
+      <details><summary>6 research publications, 1 thesis</summary>
+      <ul>
+        <li>Supervisor: Prof Malcolm Perry</li>
+        <li>PhD research supported by scholarships of the University of Cambridge and St John's College, Cambridge
+      </ul>
+      </details>
+    </article>
+  </div>
+  </div>
+  
+  <h2>Selected skills and achievements</h2>
+    <div class="controls" role="group">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn badge-physics" data-filter="physics">physics</button>
+      <button class="filter-btn badge-python" data-filter="python">python</button>
+      <button class="filter-btn badge-ai" data-filter="ai">ai</button>
+      <button class="filter-btn badge-data" data-filter="data">data</button>
+      <button class="filter-btn badge-modelling" data-filter="modelling">modelling</button>
+      <button class="filter-btn badge-comm" data-filter="comm">communication</button>
+      <button class="filter-btn badge-lead" data-filter="lead">leadership</button>
+    </div>
+
+    <div class="cards-grid">
+
+      <article class="info-card" data-family="physics">
+        <div class="info-card-head">
+        <span class="info-card-title">36 peer-reviewed scientific publications</span>
+        <span class="badge badge-physics">physics</span>
+        </div>
+        <ul>
+          <li>Made numerous novel research contributions to string theory</li> 
+          <li>9 papers as solo author, 27 papers resulting from collaboration with (often remote) colleagues </li>
+          <li>Average 35.0 citations per paper</li>
+        </ul>
+        <p><a href="https://inspirehep.net/authors/1253270">Full bibliographic data</a>
+      </article>
+
+      <article class="info-card" data-family="physics,ai,python">
+        <div class="info-card-head">
+        <span class="info-card-title">snrXvAI: automated deployment and logging for physics+AI website</span>
+        <span class="badge badge-physics">physics</span>
+        <span class="badge badge-ai">ai</span>
+        <span class="badge badge-python">python</span>
+        </div>
+        <p>
+          <ul><li>Developed backend, automated deployment and monitoring framework for a web project.</li>
+          <li>Implemented a pipeline that wraps LLM API requests to different providers within a common interface, with consistent error handling, cost-tiered model selection and controls to check untrusted model output</li>
+          <li>Automated deployment via GitHub Actions: builds a toolchain from source and generates material before publishing to GitHub Pages and saving error logs to a private repository for ongoing monitoring and performance/cost evaluation</li>
+          </ul>
+        </p>
+        <p>
+        <a href="https://github.com/blaircda/snrXvAI">Code</a>
+        <a href="https://blaircda.github.io/snrXvAI/">App</a>
+        </p>
+        <p>
+        Tools used: Python SDKs (OpenAI, Anthropic, Google GenAI) · GitHub
+        </p>
+      </article>
+      
+      <article class="info-card" data-family="python,data,modelling">
+        <div class="info-card-head">
+        <span class="info-card-title">Sports data analysis and modelling</span>
+        <span class="badge badge-python">python</span>
+        <span class="badge badge-data">data</span>
+        <span class="badge badge-modelling">modelling</span>
+        </div>
+        <ul><li>Built end-to-end Python application for predictive analysis of historical soccer results</li>
+        <li>Combined data processing and modelling (Monte Carlo, time-series regression) with statistical analysis and backtests</li>
+        <li>including interactive data visualisations via a multi-Page Streamlit interface</li>
+        </ul>
+        <p>
+          <a href="https://github.com/blaircda/interrogating-the-pyramid">Code</a>
+          <a href="https://interrogating-the-pyramid.streamlit.app">App</a>
+        </p>
+        <p>
+          Tools used: pandas · scikit-learn · Matplotlib/Seaborn · Streamlit · Git
+        </p>
+      </article>
+
+      <article class="info-card" data-family="python,data">
+        <div class="info-card-head">
+        <span class="info-card-title">Music data analysis and visualisation</span>
+        <span class="badge badge-python">python</span>
+        <span class="badge badge-data">data</span>
+        </div>
+        <ul>
+          <li>Built a customisable analysis and visualisation platform to explore personal music listening data from LastFM, accessible through an interactive Streamlit interface</li>
+        </ul>
+        <p>
+          <a href="https://github.com/blaircda/lastfm-visualisations">Code</a>
+          <a href="https://lastfm-visualisations-antiselfdual.streamlit.app">App</a>
+        </p>
+        <p>
+          Tools used: pandas · Matplotlib · Streamlit · Git
+        </p>
+      </article>
+
+
+        <article class="info-card" data-family="ai,python">
+        <div class="info-card-head">
+        <span class="info-card-title">Evaluating AI agents</span>
+        <span class="badge badge-ai">ai</span>
+        <span class="badge badge-python">python</span>
+        </div>
+        <ul>
+          <li>Developed experiments to study and test the variability and reproducibility of work done by LLM-based AI agents</li>
+          <li>Produced scripts to automate launching multiple AI agents, monitor their output and analyse the resulting task outputs and performance data</li>
+          <li>Ran experiments focused on tasks such as financial data analysis, solving physics examination questions and assessing scientific research</li>
+        </ul>
+        <p>
+          <a href="https://github.com/blaircda/agent-evaluations">Code and resuts</a>
+        </p>
+        <p>
+          Tools used: Claude Code · Gemini/Google Antigravity · Python
+        </p>
+      </article>
+
+
+      <article class="info-card" data-family="lead">
+        <div class="info-card-head">
+        <span class="info-card-title">Management and supervision</span>
+        <span class="badge badge-lead">leadership</span>
+        </div>
+        <ul>
+          <li>Recruited, supervised and mentored junior scientists as research grant co-leader</li>
+          <li>Supervised thesis projects at PhD, MSc and undergraduate level</li>
+          <li>Mentored junior scientists via international string theoy community mentoring program</li>
+        </ul>
+      </article>
+
+      <article class="info-card" data-family="comm">
+        <div class="info-card-head">
+        <span class="info-card-title">Communicating to specialist and non-specialist audiences</span>
+        <span class="badge badge-comm">communication</span>
+        </div>
+          <ul>
+          <li>Proficient production of high-quality written material, including working notes/documentation, scientific articles, teaching material</li>
+          <li>Delivered 40+ invited presentations at conferences and seminar series in 18 countries</li>
+          <li>Designed and delivered a Masters course at Vrije Universiteit Brussel, including adapting it to remote/hybrid formats during Covid-19</li>
+          <li>Gave tutorials at Vrije Universiteit Brussel, University of Cambridge and Trinity College Dublin</li>
+          </ul>
+          <p>
+          <a href="https://www.maths.tcd.ie/~cblair">Links to selected working notes, teaching material and presentations</a>
+          </p>
+      </article>
+
+
+ <!--     <article class="info-card" data-family="">
+        <div class="info-card-head">
+        <span class="info-card-title"></span>
+        <span class="badge badge-"></span>
+        </div>
+        <p>
+          <a href="">Code</a>
+          <a href="">App</a>
+          Tools used:
+        </p>
+      </article>-->
+      
+    </div>
+</div>
+
+<script>
+(function () {
+  var MATCH_ALL = false; // false = card matches ANY selected filter (OR); true = must match ALL (AND)
+
+  var buttons = document.querySelectorAll('.filter-btn');
+  var cards = document.querySelectorAll('.info-card');
+  var active = new Set(); // empty set = "all"
+
+  function parseFamilies(card) {
+    return (card.getAttribute('data-family') || '')
+      .split(',')
+      .map(function (f) { return f.trim(); })
+      .filter(Boolean);
+  }
+
+  function render() {
+    buttons.forEach(function (b) {
+      var f = b.getAttribute('data-filter');
+      var on = f === 'all' ? active.size === 0 : active.has(f);
+      b.classList.toggle('active', on);
+    });
+
+    var selected = Array.from(active);
+    cards.forEach(function (card) {
+      var families = parseFamilies(card);
+      var show = selected.length === 0 ||
+        (MATCH_ALL
+          ? selected.every(function (f) { return families.indexOf(f) !== -1; })
+          : selected.some(function (f) { return families.indexOf(f) !== -1; }));
+      card.style.display = show ? '' : 'none';
+    });
+  }
+
+  buttons.forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var filter = btn.getAttribute('data-filter');
+      if (filter === 'all') {
+        active.clear();
+      } else if (active.has(filter)) {
+        active.delete(filter);
+      } else {
+        active.add(filter);
+      }
+      render();
+    });
+  });
+
+  render();
+})();
+</script>
+</body>
+</html>
