@@ -269,15 +269,14 @@ summary { cursor: pointer; }
       <article class="info-card" data-family="physics,ai,python">
         <div class="info-card-head">
         <span class="info-card-title">snrXvAI: automated deployment and logging for physics+AI website</span>
-        <span class="badge badge-physics">physics</span>
         <span class="badge badge-ai">ai</span>
         <span class="badge badge-python">python</span>
         </div>
         <p>
           <ul><li>Developed backend, automated deployment and monitoring framework for a web project</li>
           <li>Implemented a pipeline that wraps LLM API requests to different providers within a common interface, with consistent error handling, cost-tiered model selection and controls to check untrusted model output</li>
-          <li>Incorporated a custom AI agent loop to fix broken output</li>
-          <li>Automated deployment via GitHub Actions: builds a toolchain from source and generates material before publishing to GitHub Pages and saving error logs to a private repository for ongoing monitoring and performance/cost evaluation</li>
+          <li>Added a custom AI agent loop to fix broken output</li>
+          <li>Automated deployment via GitHub Actions: wrote a workflow that builds a toolchain from source, generates site material, publishes to GitHub Pages and saves error logs to a private repository for ongoing monitoring and performance/cost evaluation</li>
           </ul>
         </p>
         <p>
@@ -289,6 +288,26 @@ summary { cursor: pointer; }
         </p>
       </article>
 
+      <article class="info-card" data-family="physics,ai,python">
+        <div class="info-card-head">
+        <span class="info-card-title">feXit: AI agent powered LaTeX compiler</span>
+        <span class="badge badge-ai">ai</span>
+        <span class="badge badge-python">python</span>
+        </div>
+        <p>
+          <ul><li>Developed a mini-agent in Python for compiling LaTeX files to pdf</li>
+          <li>Calls an LLM API to run a ReAct agent loop with access to a minimal set of hard-coded tools (read or edit source file, read error log, and compile pdf)</li>
+          <li>Ran evaluations covering different LLM models to assess agent capabilities and efficiency, including timing and cost per use</li>
+          </ul>
+        </p>
+        <p>
+        <a href="https://github.com/blaircda/feXit">Code</a>
+        </p>
+        <p>
+        Tools used: Python SDK (OpenAI) with OpenRouter API · Jupyter, pandas (for data analysis)
+        </p>
+      </article>
+      
       <article class="info-card" data-family="ai,python">
         <div class="info-card-head">
         <span class="info-card-title">Evaluating AI agents</span>
@@ -298,10 +317,10 @@ summary { cursor: pointer; }
         <ul>
           <li>Developed experiments to study and test the variability and reproducibility of work done by LLM-based AI agents</li>
           <li>Produced scripts to automate launching multiple AI agents, monitor their output and analyse the resulting task outputs and performance data</li>
-          <li>Ran experiments focused on tasks such as financial data analysis, solving physics examination questions and assessing scientific research</li>
+          <li>Ran experiments focused on tasks such algorithm choice for financial data analysis, solving physics examination questions and assessing scientific research</li>
         </ul>
         <p>
-          <a href="https://github.com/blaircda/agent-evaluations">Code and resuts</a>
+          <a href="https://github.com/blaircda/agent-evaluations">Code and results</a>
         </p>
         <p>
           Tools used: Claude Code · Gemini/Google Antigravity
